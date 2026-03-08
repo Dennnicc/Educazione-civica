@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Encyclopedia 2026 | Enterprise, Security & Ethics</title>
+  <meta name="description" content="Una guida moderna su prompting, sicurezza, etica e glossario dell'intelligenza artificiale." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-mesh"></div>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header class="topbar-wrap">
+    <div class="container">
+      <nav class="topbar" aria-label="Navigazione principale">
+        <div class="brand glass glass-hover">
+          <span class="brand-dot"></span>
+          <span>AI Encyclopedia</span>
+        </div>
+
+        <div class="nav-links glass glass-hover">
+          <button class="nav-btn active" data-page="home">Home</button>
+          <button class="nav-btn" data-page="prompting">Prompting</button>
+          <button class="nav-btn" data-page="security">Sicurezza</button>
+          <button class="nav-btn" data-page="ethics">Etica</button>
+          <button class="nav-btn" data-page="glossary">Glossario</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container site-main">
+    <section id="home" class="page active">
+      <div class="hero-grid">
+        <div class="hero-main glass glass-hover glass-shine">
+          <div class="eyebrow">Guida chiara all'IA moderna</div>
+          <h1>
+            Capire l'AI <span class="gradient-text">senza hype</span>
+          </h1>
+          <p class="lead">
+            L'intelligenza artificiale non è più una cosa da laboratorio. Oggi entra nel lavoro,
+            nella scuola, nella creatività e nella sicurezza digitale. Questa pagina spiega in modo
+            semplice cosa conta davvero: come scrivere prompt migliori, quali rischi evitare e perché
+            etica e controllo umano restano fondamentali.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-jump="prompting">Inizia dal Prompting</button>
+            <button class="btn btn-secondary" data-jump="security">Vedi i rischi</button>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card glass glass-hover">
+              <span class="stat-value">LLM</span>
+              <span class="stat-text">Modelli che leggono, analizzano e generano testo.</span>
+            </article>
+            <article class="stat-card glass glass-hover">
+              <span class="stat-value">5 aree</span>
+              <span class="stat-text">Panoramica, prompting, sicurezza, etica e lessico tecnico.</span>
+            </article>
+            <article class="stat-card glass glass-hover">
+              <span class="stat-value">1 idea</span>
+              <span class="stat-text">Usare bene l'AI vuol dire guidarla, non subirla.</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <article class="side-card glass glass-hover glass-shine">
+            <span class="side-label">Perché serve capirla</span>
+            <h3>Non basta ottenere una risposta</h3>
+            <p>
+              Un output può sembrare perfetto e comunque essere sbagliato. Serve metodo: contesto,
+              verifica, limiti chiari e revisione umana.
+            </p>
+          </article>
+
+          <article class="side-card glass glass-hover glass-shine">
+            <span class="side-label">Cosa cambia nel 2026</span>
+            <h3>Da strumento a infrastruttura</h3>
+            <p>
+              L'AI non è più solo un assistente. Sta entrando nei processi interni, nelle dashboard,
+              nelle app e nei flussi decisionali.
+            </p>
+          </article>
+        </aside>
+      </div>
+
+      <div class="cards-grid mt-28">
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Scalabilità</span>
+          <h3>Più volume, meno lavoro ripetitivo</h3>
+          <p>
+            I modelli possono leggere grandi quantità di testo, riassumere documenti, ordinare dati
+            e accelerare task che a mano richiederebbero molto più tempo.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Automazione</span>
+          <h3>Dall'esecuzione al controllo</h3>
+          <p>
+            Il valore non sta solo nel fare tutto più veloce. Sta nel liberare tempo per scegliere,
+            correggere e decidere meglio.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="prompting" class="page">
+      <div class="section-head">
+        <span class="section-kicker">Prompting</span>
+        <h2>Scrivere prompt fatti bene</h2>
+        <p class="section-desc">
+          Un buon prompt non è lungo a caso. Deve dare obiettivo, contesto, vincoli e formato finale.
+          Più la richiesta è chiara, più la risposta sarà utile.
+        </p>
+      </div>
+
+      <div class="feature-stack">
+        <article class="feature-panel glass glass-hover glass-shine">
+          <div class="feature-top">
+            <span class="feature-number">01</span>
+            <h3>Chain of Thought</h3>
+          </div>
+          <p>
+            Nei compiti complessi conviene chiedere al modello di ragionare per passaggi. Questo aiuta
+            a ridurre errori logici e risposte troppo superficiali, soprattutto in analisi, matematica,
+            pianificazione e debugging.
+          </p>
+
+          <div class="terminal glass">
+            <div class="terminal-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <code>
+PROMPT
+Analizza questo bilancio.
+1. Calcola prima il margine operativo.
+2. Poi valuta i costi straordinari.
+3. Infine dammi l'utile netto.
+4. Mostra tutto in modo chiaro e ordinato.
+            </code>
+          </div>
+        </article>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="info-card glass glass-hover">
+            <span class="card-kicker">02 · Role prompting</span>
+            <h3>Dai un ruolo preciso</h3>
+            <p>
+              Frasi come “agisci come un tutor di matematica” o “rispondi come un consulente marketing”
+              aiutano il modello a stare nel contesto giusto.
+            </p>
+          </article>
+
+          <article class="info-card glass glass-hover">
+            <span class="card-kicker">03 · Few-shot</span>
+            <h3>Mostra esempi veri</h3>
+            <p>
+              Se dai 2 o 3 esempi di input e output, il modello capisce meglio stile, struttura e livello
+              della risposta che vuoi ottenere.
+            </p>
+          </article>
+
+          <article class="info-card glass glass-hover">
+            <span class="card-kicker">04 · Vincoli</span>
+            <h3>Metti limiti utili</h3>
+            <p>
+              Lunghezza, tono, lingua, pubblico, formato e cose da evitare: questi dettagli fanno spesso
+              la differenza tra una risposta vaga e una davvero pronta da usare.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="security" class="page">
+      <div class="section-head">
+        <span class="section-kicker">Sicurezza</span>
+        <h2>Rischi da non ignorare</h2>
+        <p class="section-desc">
+          Usare l'AI senza regole chiare può creare problemi seri: perdita di dati, uso di tool non autorizzati,
+          output sbagliati o file malevoli che manipolano il modello.
+        </p>
+      </div>
+
+      <div class="cards-grid cards-grid-2">
+        <article class="info-card glass glass-hover danger-card">
+          <span class="card-kicker">Rischio 01</span>
+          <h3>Data leakage</h3>
+          <p>
+            Caricare documenti sensibili in strumenti pubblici può esporre informazioni interne,
+            codice, contratti o dati dei clienti.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover danger-card">
+          <span class="card-kicker">Rischio 02</span>
+          <h3>Prompt injection</h3>
+          <p>
+            Un testo o un file può contenere istruzioni nascoste per spingere il modello a ignorare regole,
+            cambiare comportamento o far trapelare dati.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Rischio 03</span>
+          <h3>Shadow AI</h3>
+          <p>
+            Quando dipendenti o collaboratori usano tool esterni senza approvazione, l'azienda perde controllo,
+            audit e coerenza nelle policy.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Rischio 04</span>
+          <h3>Falsa affidabilità</h3>
+          <p>
+            Una risposta scritta bene non è automaticamente corretta. Il tono sicuro può nascondere errori,
+            fonti inventate o passaggi mancanti.
+          </p>
+        </article>
+      </div>
+
+      <article class="feature-panel glass glass-hover glass-shine mt-28">
+        <div class="feature-top">
+          <span class="feature-number">Base minima</span>
+          <h3>Come usarla in modo serio</h3>
+        </div>
+        <p>
+          Servono almeno queste cose: policy sui dati, revisione umana, scelta attenta dei modelli,
+          controllo dei permessi e log delle attività. Senza questa base, l'AI porta più rischio che valore.
+        </p>
+      </article>
+    </section>
+
+    <section id="ethics" class="page">
+      <div class="section-head">
+        <span class="section-kicker">Etica</span>
+        <h2>Impatto sociale e responsabilità</h2>
+        <p class="section-desc">
+          L'AI impara dai dati che riceve. Se quei dati hanno limiti, errori o squilibri, anche il modello
+          può ripeterli o amplificarli.
+        </p>
+      </div>
+
+      <div class="cards-grid cards-grid-2">
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Tema 01</span>
+          <h3>Bias algoritmico</h3>
+          <p>
+            Se i dati di partenza sono sbilanciati, il modello può replicare stereotipi o trattare persone
+            e gruppi in modo non equo.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Tema 02</span>
+          <h3>Allucinazioni</h3>
+          <p>
+            A volte il modello inventa dettagli, fatti o citazioni. Il problema è che lo fa in modo convincente,
+            quindi chi legge può fidarsi troppo.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover">
+          <span class="card-kicker">Tema 03</span>
+          <h3>Controllo umano</h3>
+          <p>
+            Anche se l'AI suggerisce una scelta, la responsabilità resta umana. Serve sempre qualcuno che verifichi,
+            approvi e si assuma la decisione finale.
+          </p>
+        </article>
+
+        <article class="info-card glass glass-hover success-card">
+          <span class="card-kicker">Tema 04</span>
+          <h3>Futuro del lavoro</h3>
+          <p>
+            Non è una gara uomo contro macchina. Conta chi sa usare questi strumenti bene, correggerli
+            e integrarli in un processo reale.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="glossary" class="page">
+      <div class="section-head">
+        <span class="section-kicker">Glossario</span>
+        <h2>Termini base da capire</h2>
+        <p class="section-desc">
+          Una mini tabella per leggere meglio articoli, video e spiegazioni tecniche sull'intelligenza artificiale.
+        </p>
+      </div>
+
+      <div class="table-wrap glass glass-hover">
+        <table>
+          <thead>
+            <tr>
+              <th>Termine</th>
+              <th>Definizione</th>
+              <th>Perché conta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Token</strong></td>
+              <td>La più piccola unità di testo letta o generata dal modello.</td>
+              <td>Influisce su costo, lunghezza massima e velocità.</td>
+            </tr>
+            <tr>
+              <td><strong>LLM</strong></td>
+              <td>Large Language Model, cioè un modello linguistico addestrato su enormi quantità di testo.</td>
+              <td>È la base di molti chatbot e strumenti moderni.</td>
+            </tr>
+            <tr>
+              <td><strong>RLHF</strong></td>
+              <td>Ottimizzazione del modello tramite feedback umano.</td>
+              <td>Aiuta a rendere l'output più utile, sicuro e coerente.</td>
+            </tr>
+            <tr>
+              <td><strong>Transformer</strong></td>
+              <td>L'architettura neurale usata da gran parte dei modelli moderni.</td>
+              <td>Ha reso possibile il salto di qualità degli LLM.</td>
+            </tr>
+            <tr>
+              <td><strong>Prompt injection</strong></td>
+              <td>Tecnica che prova a manipolare il modello con istruzioni nascoste.</td>
+              <td>È uno dei rischi più importanti quando l'AI legge contenuti esterni.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-box glass glass-hover">
+      <p>© 2026 AI Encyclopedia · Guida informativa su prompting, sicurezza ed etica.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
